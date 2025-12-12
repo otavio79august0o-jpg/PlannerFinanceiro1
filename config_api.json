@@ -1,0 +1,31 @@
+{
+  "free_tier": {
+    "gemini_api_keys": [
+      "AIzaSyAev3hSflLpHW1IOy_YPA3VSZA2jwVUwao",
+      "",
+      ""
+    ],
+    "project_ids": [
+      "612720870094",
+      "",
+      ""
+    ]
+  },
+  "premium_tier": {
+    "gemini_api_keys": [
+      "",
+      "",
+      ""
+    ],
+    "project_ids": [
+      "",
+      "",
+      ""
+    ]
+  },
+  "settings": {
+    "auto_rotate_keys": true,
+    "search_cost_warning": true,
+    "max_search_queries_per_day": 10
+  }
+}

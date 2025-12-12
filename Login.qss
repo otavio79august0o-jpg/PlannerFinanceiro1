@@ -1,0 +1,117 @@
+/* --- Light, high-contrast theme (blue accent) --- */
+
+QDialog#LoginDialog {
+    background-color: #f8fafc; /* Cor de fundo principal (cinza bem claro) */
+}
+
+QWidget {
+    color: #0f172a; /* Cor do texto principal (slate-900) */
+    font-family: 'Segoe UI', 'Arial', sans-serif;
+}
+
+/* --- Títulos --- */
+QLabel#ATSTitle {
+    color: #1e40af; /* Azul corporativo escuro (blue-800) */
+    font-size: 16pt; /* Definido no .ui, mas garantido aqui */
+    font-weight: bold; /* Definido no .ui, mas garantido aqui */
+    /*
+       CORREÇÃO: Removido padding, margin e border que causavam o corte
+       do texto dentro da altura máxima de 40px definida no .ui
+    */
+    padding: 2px; /* Adicionado um padding mínimo para não achatar o texto */
+}
+
+QLabel#titleLabel {
+    color: #334155; /* Cinza escuro (slate-700) */
+    font-size: 12pt;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* --- Campos de Texto (Inputs) --- */
+QLineEdit {
+    background: #ffffff;
+    color: #0f172a;
+    border: 1px solid #cbd5e1; /* slate-300 */
+    border-radius: 8px;
+    padding: 10px 12px;
+    font-size: 10pt;
+}
+QLineEdit:focus {
+    border: 2px solid #2563eb; /* Borda azul mais forte ao focar (blue-600) */
+}
+QLineEdit[readOnly="true"] {
+    background-color: #f1f5f9; /* Fundo cinza para campos somente leitura */
+    color: #64748b; /* Texto mais claro */
+    border: 1px solid #e2e8f0;
+}
+
+
+/* --- Botões --- */
+QPushButton {
+    background-color: #2563eb; /* Azul principal (blue-600) */
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 11pt;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #1d4ed8; /* Azul mais escuro no hover (blue-700) */
+}
+QPushButton:pressed {
+    background-color: #1e40af; /* Azul ainda mais escuro ao pressionar (blue-800) */
+}
+QPushButton:disabled {
+    background-color: #e2e8f0; /* Cinza para botão desabilitado (slate-200) */
+    color: #94a3b8; /* Texto cinza (slate-400) */
+}
+/* Botão de Cancelar com estilo diferente */
+QPushButton#cancelButton {
+    background-color: #ffffff;
+    color: #475569; /* Cinza (slate-600) */
+    border: 1px solid #cbd5e1; /* Borda cinza (slate-300) */
+}
+QPushButton#cancelButton:hover {
+    background-color: #f1f5f9; /* Fundo cinza claro no hover (slate-100) */
+    border-color: #94a3b8;
+}
+QPushButton#cancelButton:pressed {
+    background-color: #e2e8f0; /* Fundo cinza mais escuro ao pressionar */
+}
+
+
+/* --- Labels do Formulário --- */
+QFormLayout QLabel {
+    font-size: 10pt;
+    font-weight: 600;
+    padding-top: 5px;
+}
+
+/* --- Label de Status --- */
+QLabel#statusLabel {
+    color: #475569; /* Cinza (slate-600) */
+    font-size: 9pt;
+    font-weight: normal;
+}
+/* Estilo para as Caixas de Seleção (ComboBox) */
+QComboBox {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 3px 8px;
+    background-color: #f0f0f0; /* Um fundo cinza claro */
+    color: #333;
+}
+
+QComboBox:hover {
+    border-color: #3498db;
+}
+
+/* Estilo para a lista que aparece ao clicar */
+QComboBox QAbstractItemView {
+    border: 1px solid #ccc;
+    background-color: white;
+    color: #333;
+    selection-background-color: #3498db;
+}
